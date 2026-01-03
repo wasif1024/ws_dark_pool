@@ -1,5 +1,7 @@
 # Web3 Dark Pool on Solana
 
+![Dark Pools](assets/dark-pools.png)
+
 > **⚠️ Work in Progress**: This project is currently under active development. We're building a decentralized dark pool implementation on Solana using Arcium's Multi-Party Computation (MPC) infrastructure.
 
 A decentralized dark pool implementation built on Solana using [Arcium's](https://www.arcium.com) Multi-Party Computation (MPC) infrastructure. This project aims to build trustless, encrypted trading pools that enable large trades to be executed privately without revealing order details until execution.
